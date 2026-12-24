@@ -1,260 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms and Conditions - IFRS Coach</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary-color: #1a2530; /* Deep Navy */
-            --accent-color: #0366d6; /* Link Blue */
-            --bg-color: #f4f7f6; /* Soft Gray-Blue Background */
-            --card-bg: #ffffff;
-            --text-color: #4a5568;
-            --heading-color: #1a202c;
-            --border-color: #e2e8f0;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.8;
-            margin: 0;
-            padding: 40px 20px;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* The Paper Card Container */
-        .legal-container {
-            background-color: var(--card-bg);
-            max-width: 850px;
-            margin: 0 auto;
-            padding: 60px 80px;
-            border-radius: 12px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.08); /* Soft diffuse shadow */
-            opacity: 0; /* Start hidden for animation */
-            animation: containerFadeIn 1s ease-out forwards;
-        }
-
-        /* Typography */
-        h1, h2, h3 {
-            font-family: 'Playfair Display', serif; /* Premium Serif for Headings */
-            color: var(--heading-color);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            border-bottom: none;
-            text-align: center;
-            letter-spacing: -0.5px;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        h3 {
-            font-size: 1.15rem;
-            margin-top: 25px;
-            color: #2d3748;
-        }
-
-        p, ul {
-            margin-bottom: 20px;
-            font-size: 1.05rem;
-        }
-
-        strong {
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-
-        /* The Date Badge */
-        .date-badge {
-            display: block;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #718096;
-            margin-bottom: 50px;
-            font-weight: 500;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* Lists */
-        ul {
-            padding-left: 20px;
-        }
-        
-        li {
-            margin-bottom: 10px;
-        }
-
-        /* Links */
-        a {
-            color: var(--accent-color);
-            text-decoration: none;
-            transition: all 0.2s ease;
-            border-bottom: 1px dotted transparent;
-        }
-
-        a:hover {
-            color: #024bb0;
-            border-bottom: 1px solid #024bb0;
-        }
-
-        /* Footer */
-        .footer {
-            margin-top: 60px;
-            padding-top: 30px;
-            border-top: 1px solid var(--border-color);
-            text-align: center;
-            font-size: 0.9rem;
-            color: #a0aec0;
-        }
-
-        /* --- Professional Scroll Animations --- */
-        
-        /* The class we add via JS to trigger animation */
-        .reveal-section {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s cubic-bezier(0.165, 0.84, 0.44, 1); /* Smooth cubic bezier */
-        }
-
-        .reveal-section.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Initial Page Load Animation */
-        @keyframes containerFadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Mobile Responsiveness */
-        @media (max-width: 600px) {
-            body { padding: 20px 10px; }
-            .legal-container { padding: 40px 25px; }
-            h1 { font-size: 2rem; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms and Conditions - IFRS Key</title>
+<meta name="description" content="The terms for using the IFRS Key app.">
+<meta name="theme-color" content="#2d5bff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="legal-container">
-        <h1>Terms and Conditions</h1>
-        <span class="date-badge">Effective Date: January 1, 2026</span>
-
-        <div class="reveal-section">
-            <h2>1. Acceptance of Terms</h2>
-            <p>By downloading, accessing, or using the IFRS Coach application ("App"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>2. Disclaimer & Intellectual Property</h2>
-            
-            <h3>a. Independent Developer</h3>
-            <p>This App is developed by <strong>Mustafa Sharara</strong> and is <strong>NOT</strong> affiliated with, endorsed by, or approved by the IFRS Foundation.</p>
-
-            <h3>b. Trademarks</h3>
-            <p>'IFRS', 'IASB', 'IFRIC', 'IAS', and 'SIC' are registered trademarks of the IFRS Foundation. They are used in this App solely for educational and referential purposes under the principle of "Fair Use" to describe the content being taught.</p>
-
-            <h3>c. Content Ownership</h3>
-            <ul>
-                <li>The original text of the IFRS Standards is copyright © IFRS Foundation.</li>
-                <li>The summaries, explanations, quizzes, and flashcards provided in this App are original works created by the Developer and are protected by copyright law.</li>
-            </ul>
-
-            <h3>d. No Professional Advice</h3>
-            <p>The content provided in this App is for educational and informational purposes only. It does <strong>NOT</strong> constitute professional accounting, financial, or legal advice. The Developer is not responsible for any financial decisions made based on the information in this App. Always consult the official standards and a qualified professional for specific accounting matters.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>3. License to Use</h2>
-            <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use the App for your personal, non-commercial use. You agree not to:</p>
-            <ul>
-                <li>Reproduce, duplicate, copy, sell, or exploit any portion of the App.</li>
-                <li>Reverse engineer or attempt to extract the source code of the App.</li>
-                <li>Use the App for any illegal or unauthorized purpose.</li>
-            </ul>
-        </div>
-
-        <div class="reveal-section">
-            <h2>4. User-Generated Content</h2>
-            <p>Any notes or data you create within the App are stored locally on your device. We are not responsible for the loss of this data due to device failure, uninstallation, or other causes.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>5. Updates and Availability</h2>
-            <p>We reserve the right to modify, suspend, or discontinue the App (or any part thereof) at any time with or without notice. We are not liable to you or any third party for any modification, suspension, or discontinuance of the App.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>6. Limitation of Liability</h2>
-            <p>To the fullest extent permitted by law, the Developer shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the App.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>7. Governing Law</h2>
-            <p>These Terms shall be governed and construed in accordance with the laws of the jurisdiction in which the Developer resides, without regard to its conflict of law provisions.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>8. Changes to Terms</h2>
-            <p>We reserve the right to update or modify these Terms at any time. Your continued use of the App following the posting of any changes constitutes acceptance of those changes.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>9. Contact Information</h2>
-            <p>If you have any questions about these Terms, please contact us at: <a href="mailto:support@ifrsapp.zohodesk.eu">support@ifrsapp.zohodesk.eu</a></p>
-        </div>
-
-        <div class="footer reveal-section">
-            &copy; 2026 Mustafa Sharara. All rights reserved.
-        </div>
-    </div>
-
-    <script>
-        // Simple Intersection Observer for "Reveal on Scroll"
-        document.addEventListener("DOMContentLoaded", function() {
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.1 // Trigger when 10% of the element is visible
-            };
-
-            const observer = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target); // Only animate once
-                    }
-                });
-            }, observerOptions);
-
-            const sections = document.querySelectorAll('.reveal-section');
-            sections.forEach(section => {
-                observer.observe(section);
-            });
-        });
-    </script>
-
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><img src="logo.svg" alt="IFRS Key home" width="36" height="36"><span>IFRS Key</span></a><nav aria-label="Main"><a href="index.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><svg viewBox="110 188 294 136" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="177" cy="256" r="50"/><path d="M227 256H384V303M338 256V280"/></svg><h1>Terms and Conditions</h1><p>The rules for using IFRS Key, in plain English.</p><p class="date">Effective 24 December 2026</p></div></div>
+<div class="sum"><ul class="wrap"><li><strong>For learning only</strong>The App isn't professional advice.</li><li><strong>Check AI answers</strong>They can be wrong or out of date.</li><li><strong>Your notes stay yours</strong>You own the content you create.</li><li><strong>Independent</strong>Not affiliated with the IFRS Foundation.</li></ul></div>
+<div class="wrap doc"><aside class="toc"><nav aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#acceptance-of-terms">1. Acceptance of Terms</a></li><li><a href="#disclaimer-intellectual-property">2. Disclaimer &amp; Intellectual Property</a></li><li><a href="#ai-expert">3. AI Expert</a></li><li><a href="#your-account">4. Your Account</a></li><li><a href="#licence-to-use">5. Licence to Use</a></li><li><a href="#your-content">6. Your Content</a></li><li><a href="#ads-and-purchases">7. Ads and Purchases</a></li><li><a href="#updates-and-availability">8. Updates and Availability</a></li><li><a href="#limitation-of-liability">9. Limitation of Liability</a></li><li><a href="#governing-law">10. Governing Law</a></li><li><a href="#changes-to-terms">11. Changes to Terms</a></li><li><a href="#contact-information">12. Contact Information</a></li></ol></details></nav></aside>
+<article>
+<section id="acceptance-of-terms">
+<h2>1. Acceptance of Terms</h2>
+<p>By downloading or using IFRS Key ("the App", previously called IFRS Coach), you agree to these Terms and Conditions ("Terms"). If you do not agree, please do not use the App. Our <a href="privacy.html">Privacy Policy</a> explains how we handle your data.</p>
+</section>
+<section id="disclaimer-intellectual-property">
+<h2>2. Disclaimer &amp; Intellectual Property</h2>
+<h3>a. Independent developer</h3>
+<p>The App is developed by <strong>Mustafa Sharara</strong> ("the Developer", "we") and is <strong>NOT</strong> affiliated with, endorsed by, or approved by the IFRS Foundation.</p>
+<h3>b. Trademarks</h3>
+<p>'IFRS', 'IASB', 'IFRIC', 'IAS' and 'SIC' are trademarks of the IFRS Foundation. The App uses them only to describe the subject being taught.</p>
+<h3>c. Content ownership</h3>
+<ul>
+<li>The original text of the IFRS Standards is copyright &copy; IFRS Foundation.</li>
+<li>The summaries, explanations, quizzes and flashcards in the App are created by the Developer and are protected by copyright law.</li>
+</ul>
+<h3>d. No professional advice</h3>
+<p>The App is for education and information only. It does <strong>NOT</strong> provide professional accounting, financial or legal advice. Always check the official standards and ask a qualified professional about specific matters.</p>
+</section>
+<section id="ai-expert">
+<h2>3. AI Expert</h2>
+<p>AI Expert uses artificial intelligence (Google Gemini) to answer questions.</p>
+<ul>
+<li><strong>Answers can be wrong, incomplete or out of date.</strong> Check them against the official standards before you rely on them.</li>
+<li>Don't enter personal, confidential or client information.</li>
+<li>Don't use AI Expert to create harmful or illegal content, or try to get around its limits.</li>
+<li>You can rate or report an answer in the App. We may review what you send.</li>
+<li>We may limit how many questions you can ask, or change or pause AI Expert.</li>
+</ul>
+</section>
+<section id="your-account">
+<h2>4. Your Account</h2>
+<p>Some features need an account. Give accurate details, keep your sign-in secure and tell us if you think someone else has used your account. You must be at least 13 to use the App. You can delete your account at any time, as explained in the Privacy Policy.</p>
+</section>
+<section id="licence-to-use">
+<h2>5. Licence to Use</h2>
+<p>We grant you a personal, non-exclusive, non-transferable, revocable licence to use the App for your own learning. You agree not to:</p>
+<ul>
+<li>reproduce, copy, sell or exploit any part of the App</li>
+<li>reverse engineer the App or try to extract its source code, except where the law allows it</li>
+<li>use automated tools to collect content from the App, or interfere with its security</li>
+<li>use the App for any illegal or unauthorised purpose</li>
+</ul>
+</section>
+<section id="your-content">
+<h2>6. Your Content</h2>
+<p>You keep ownership of the notes and other content you create. If you are signed in, we store this content online so that it syncs between your devices. If you use the App as a guest, it may be stored only on your device. We take care of your data, but please keep your own copy of anything important.</p>
+</section>
+<section id="ads-and-purchases">
+<h2>7. Ads and Purchases</h2>
+<p>The App may show ads, and may offer optional tips. Tips are voluntary and don't unlock any features. Payments are handled by the app store, under its own terms and refund rules. If we offer paid subscriptions, we will show the price, renewal and cancellation terms before you buy.</p>
+</section>
+<section id="updates-and-availability">
+<h2>8. Updates and Availability</h2>
+<p>We may change, suspend or discontinue the App or any part of it. We try to keep the App accurate and available, but we can't guarantee that it will always be up to date, uninterrupted or free of errors.</p>
+</section>
+<section id="limitation-of-liability">
+<h2>9. Limitation of Liability</h2>
+<p>To the fullest extent permitted by law, the Developer is not liable for indirect, incidental, special, consequential or punitive damages, including loss of profits, data or goodwill, that result from using or being unable to use the App.</p>
+<p>Nothing in these Terms limits liability that cannot be limited by law, including for death or personal injury caused by negligence, or for fraud. Your legal rights as a consumer are not affected.</p>
+</section>
+<section id="governing-law">
+<h2>10. Governing Law</h2>
+<p>These Terms are governed by the laws of the place where the Developer resides. If you are a consumer, you also keep any protection that the law of the country where you live gives you.</p>
+</section>
+<section id="changes-to-terms">
+<h2>11. Changes to Terms</h2>
+<p>We may update these Terms. We will post the new version on this page and change the date at the top. If a change is significant, we will also tell you in the App or by email. If you keep using the App after a change takes effect, you accept the new Terms.</p>
+</section>
+<section id="contact-information">
+<h2>12. Contact Information</h2>
+<p>For questions about these Terms, email <a href="mailto:support@ifrsapp.zohodesk.eu">support@ifrsapp.zohodesk.eu</a>.</p>
+</section>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="deletion.html">Delete your data</a></nav>
+<p>IFRS Key is developed by Mustafa Sharara. It is not affiliated with, endorsed by or approved by the IFRS Foundation.</p>
+<p>&copy; 2026 Mustafa Sharara. All rights reserved.</p></div></footer>
 </body>
 </html>
