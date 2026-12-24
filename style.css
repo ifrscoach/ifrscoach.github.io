@@ -58,3 +58,6 @@ article section+section{margin-top:44px;padding-top:44px;border-top:1px solid va
 .foot p{max-width:62em}
 @media(max-width:560px){.top .wrap{gap:8px}.top nav a{padding:10px 8px;font-size:14px}.hero svg,.home .hero svg{right:-90px;top:78%;width:300px;opacity:.16}.brand span{display:none}}
 @media print{.top,.toc,.hero svg,.foot nav{display:none}.hero{color:#000;background:none}.hero h1,.hero p{color:#000}}
+@media(prefers-reduced-motion:no-preference){.hero svg{animation:key 2.8s cubic-bezier(.22,1,.36,1) both}.hero h1,.hero p,.hero .btn{animation:rise .6s ease-out both}.hero p{animation-delay:.08s}.hero .btn,.hero .date{animation-delay:.16s}.card,.btn,.brand img{transition:transform .2s ease-out,border-color .2s}.card:hover{transform:translateY(-3px);border-color:var(--link)}.btn:active{transform:scale(.97)}.brand:hover img{transform:rotate(-20deg)}}
+@keyframes key{0%{transform:translate(45%,-50%) rotate(-14deg) rotateX(0);opacity:0}45%{transform:translate(0,-50%) rotate(-14deg) rotateX(0)}100%{transform:translate(0,-50%) rotate(-14deg) rotateX(360deg)}}
+@keyframes rise{from{transform:translateY(12px);opacity:0}}
