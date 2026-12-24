@@ -1,271 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Deletion Request - IFRS Coach</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary-color: #1a2530;
-            --accent-color: #0366d6;
-            --bg-color: #f4f7f6;
-            --card-bg: #ffffff;
-            --text-color: #4a5568;
-            --heading-color: #1a202c;
-            --border-color: #e2e8f0;
-            --danger-color: #e02424; /* Professional Warning Red */
-            --danger-hover: #c81e1e;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.8;
-            margin: 0;
-            padding: 40px 20px;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Card Container */
-        .legal-container {
-            background-color: var(--card-bg);
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 60px 80px;
-            border-radius: 12px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
-            opacity: 0;
-            animation: containerFadeIn 1s ease-out forwards;
-        }
-
-        /* Typography */
-        h1, h2, h3 {
-            font-family: 'Playfair Display', serif;
-            color: var(--heading-color);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            border-bottom: none;
-            text-align: center;
-            letter-spacing: -0.5px;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        h3 {
-            font-size: 1.15rem;
-            margin-top: 25px;
-            color: #2d3748;
-            font-weight: 700;
-        }
-
-        p, ul, ol {
-            margin-bottom: 20px;
-            font-size: 1.05rem;
-        }
-
-        strong {
-            color: var(--heading-color);
-            font-weight: 600;
-        }
-
-        /* Lists */
-        ul, ol {
-            padding-left: 20px;
-            color: var(--text-color);
-        }
-        
-        li {
-            margin-bottom: 10px;
-        }
-
-        /* Date Badge */
-        .date-badge {
-            display: block;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #718096;
-            margin-bottom: 50px;
-            font-weight: 500;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* Links */
-        a {
-            color: var(--accent-color);
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        a:not(.btn-delete):hover {
-            color: #024bb0;
-            text-decoration: underline;
-        }
-
-        /* Premium Delete Button */
-        .btn-delete {
-            display: inline-block;
-            background-color: var(--danger-color);
-            color: white !important;
-            padding: 14px 28px;
-            border-radius: 8px;
-            font-weight: 600;
-            margin-top: 15px;
-            margin-bottom: 15px;
-            box-shadow: 0 4px 10px rgba(224, 36, 36, 0.2);
-            transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
-            text-align: center;
-        }
-
-        .btn-delete:hover {
-            background-color: var(--danger-hover);
-            text-decoration: none;
-            transform: translateY(-2px); /* Subtle lift */
-            box-shadow: 0 6px 15px rgba(224, 36, 36, 0.3);
-        }
-
-        /* Footer */
-        .footer {
-            margin-top: 60px;
-            padding-top: 30px;
-            border-top: 1px solid var(--border-color);
-            text-align: center;
-            font-size: 0.9rem;
-            color: #a0aec0;
-        }
-        
-        .footer a {
-            color: #718096;
-            margin: 0 8px;
-        }
-
-        /* --- Animations --- */
-        .reveal-section {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
-        }
-
-        .reveal-section.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        @keyframes containerFadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Mobile Responsiveness */
-        @media (max-width: 600px) {
-            body { padding: 20px 10px; }
-            .legal-container { padding: 40px 25px; }
-            h1 { font-size: 2rem; }
-            .btn-delete { width: 100%; } /* Full width button on mobile */
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your data - IFRS Key</title>
+<meta name="description" content="How to delete your IFRS Key account and data, in the app or by email.">
+<meta name="theme-color" content="#2d5bff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="legal-container">
-        <h1>Data Deletion Request</h1>
-        <span class="date-badge">Effective Date: January 19, 2026</span>
-
-        <div class="reveal-section">
-            <h2>1. Introduction</h2>
-            <p>At <strong>IFRS Coach</strong>, we respect your right to control your data. In accordance with Google Play's Data Safety policies and our Privacy Policy, you may request the complete deletion of your account and associated data at any time.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>2. Data That Will Be Deleted</h2>
-            <p>When your deletion request is processed, the following data will be permanently removed from our servers (Google Firestore & Firebase Auth):</p>
-            <ul>
-                <li><strong>Account Credentials:</strong> Your registered email and encrypted password.</li>
-                <li><strong>User Profile:</strong> Your name, avatar, and language preferences.</li>
-                <li><strong>Learning Progress:</strong> All course progress, bookmarks, and quiz scores.</li>
-                <li><strong>Personal Notes:</strong> Any notes you have saved within the application.</li>
-            </ul>
-            <p style="color: var(--danger-color); font-style: italic;">Note: This action is irreversible. Once deleted, your data cannot be recovered.</p>
-        </div>
-
-        <div class="reveal-section">
-            <h2>3. How to Request Deletion</h2>
-
-            <h3>Option A: In-App Deletion (Instant)</h3>
-            <p>If you still have the app installed and can log in:</p>
-            <ol>
-                <li>Open the <strong>IFRS Coach</strong> app.</li>
-                <li>Go to <strong>Profile / Settings</strong>.</li>
-                <li>Scroll down and tap <strong>Delete Account</strong>.</li>
-                <li>Confirm your choice. Your data will be deleted immediately.</li>
-            </ol>
-        </div>
-
-        <div class="reveal-section">
-            <h3>Option B: Web Request (If you cannot access the app)</h3>
-            <p>If you have uninstalled the app or cannot log in, you may request deletion manually. We will process your request within 30 days.</p>
-            
-            <p>Click the button below to generate a deletion request email:</p>
-
-            <a href="mailto:support@ifrsapp.zohodesk.eu?subject=Account Deletion Request&body=I request the deletion of my IFRS Coach account and all associated data.%0D%0A%0D%0AMy Registered Email: [Please insert your email here]" class="btn-delete">
-                Request Account Deletion via Email
-            </a>
-
-            <p style="margin-top: 25px; font-size: 0.95rem; color: #718096;">
-                Alternatively, you can email us directly at <a href="mailto:support@ifrsapp.zohodesk.eu">support@ifrsapp.zohodesk.eu</a> with the subject line <strong>"Delete Account"</strong>. Please include the email address used to register the account.
-            </p>
-        </div>
-
-        <div class="footer reveal-section">
-            &copy; 2026 Mustafa Sharara. All rights reserved.<br><br>
-            <a href="https://khnumx1z2.github.io/.github.io/privacy.html">Privacy Policy</a> • 
-            <a href="https://khnumx1z2.github.io/.github.io/terms.html">Terms of Service</a>
-        </div>
-    </div>
-
-    <script>
-        // Reveal on Scroll Script
-        document.addEventListener("DOMContentLoaded", function() {
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.1 
-            };
-
-            const observer = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-
-            const sections = document.querySelectorAll('.reveal-section');
-            sections.forEach(section => {
-                observer.observe(section);
-            });
-        });
-    </script>
-
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><img src="logo.svg" alt="IFRS Key home" width="36" height="36"><span>IFRS Key</span></a><nav aria-label="Main"><a href="index.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><svg viewBox="110 188 294 136" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="177" cy="256" r="50"/><path d="M227 256H384V303M338 256V280"/></svg><h1>Delete your data</h1><p>Two ways to delete your IFRS Key account and the data linked to it.</p><p class="date">Effective 24 December 2026</p></div></div>
+<div class="sum"><ul class="wrap"><li><strong>In the App</strong>My Hub, your name, then Delete account.</li><li><strong>By email</strong>We process requests within 30 days.</li></ul></div>
+<div class="wrap doc"><aside class="toc"><nav aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-we-delete">1. What We Delete</a></li><li><a href="#what-we-keep">2. What We Keep</a></li><li><a href="#delete-it-in-the-app">3. Delete It in the App</a></li><li><a href="#ask-us-by-email">4. Ask Us by Email</a></li></ol></details></nav></aside>
+<article>
+<section id="what-we-delete">
+<h2>1. What We Delete</h2>
+<p>When your request is processed, we permanently remove this data from our live database:</p>
+<ul>
+<li><strong>Your account:</strong> email address and sign-in details.</li>
+<li><strong>Your profile:</strong> name, avatar, country, language and other preferences.</li>
+<li><strong>Your learning data:</strong> progress, bookmarks, notes, highlights, quiz scores and flashcard ratings.</li>
+<li><strong>AI Expert:</strong> your conversations and any feedback you sent.</li>
+</ul>
+<p><strong>This can't be undone.</strong></p>
+</section>
+<section id="what-we-keep">
+<h2>2. What We Keep</h2>
+<p>Database backups can hold deleted data for up to 14 days. We also keep limited records of your consent choices and of the deletion itself, to show that we met our legal obligations. The <a href="privacy.html#how-long-we-keep-your-data">Privacy Policy</a> has the details.</p>
+</section>
+<section id="delete-it-in-the-app">
+<h2>3. Delete It in the App</h2>
+<ol><li>Open IFRS Key and go to <strong>My Hub</strong>.</li><li>Tap your name at the top.</li><li>Tap <strong>Delete account</strong> and confirm.</li></ol>
+</section>
+<section id="ask-us-by-email">
+<h2>4. Ask Us by Email</h2>
+<p>Use this if you can't open the App, or if in-app deletion doesn't complete. Write from the email address on your account. We will process your request within 30 days.</p>
+<p><a class="btn" href="mailto:support@ifrsapp.zohodesk.eu?subject=Delete%20Account&amp;body=Please%20delete%20my%20IFRS%20Key%20account%20and%20all%20associated%20data.%0D%0A%0D%0AMy%20registered%20email%3A%20">Request deletion by email</a></p>
+<p>Or email <a href="mailto:support@ifrsapp.zohodesk.eu">support@ifrsapp.zohodesk.eu</a> with the subject "Delete Account".</p>
+</section>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="deletion.html">Delete your data</a></nav>
+<p>IFRS Key is developed by Mustafa Sharara. It is not affiliated with, endorsed by or approved by the IFRS Foundation.</p>
+<p>&copy; 2026 Mustafa Sharara. All rights reserved.</p></div></footer>
 </body>
 </html>
