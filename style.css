@@ -61,3 +61,12 @@ article section+section{margin-top:44px;padding-top:44px;border-top:1px solid va
 @media(prefers-reduced-motion:no-preference){.hero svg{animation:key 2.8s cubic-bezier(.22,1,.36,1) both}.hero h1,.hero p,.hero .btn{animation:rise .6s ease-out both}.hero p{animation-delay:.08s}.hero .btn,.hero .date{animation-delay:.16s}.card,.btn,.brand img{transition:transform .2s ease-out,border-color .2s}.card:hover{transform:translateY(-3px);border-color:var(--link)}.btn:active{transform:scale(.97)}.brand:hover img{transform:rotate(-20deg)}}
 @keyframes key{0%{transform:translate(45%,-50%) rotate(-14deg) rotateX(0);opacity:0}45%{transform:translate(0,-50%) rotate(-14deg) rotateX(0)}100%{transform:translate(0,-50%) rotate(-14deg) rotateX(360deg)}}
 @keyframes rise{from{transform:translateY(12px);opacity:0}}
+.feat{display:grid;gap:44px 72px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));padding-block:72px}
+.feat p{max-width:34em}
+.note{padding-block:56px}
+.note p{max-width:42em}
+.q{border-top:1px solid var(--line)}
+.q:first-of-type{margin-top:16px}
+.q summary{padding:14px 0;cursor:pointer;font-weight:600;color:var(--ink)}
+.q summary:hover{color:var(--link)}
+.q p{margin:0;padding-bottom:18px}
