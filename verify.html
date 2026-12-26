@@ -35,7 +35,7 @@
 <div class="hero"><div class="wrap"><svg viewBox="110 188 294 136" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="177" cy="256" r="50"/><path d="M227 256H384V303M338 256V280"/></svg><h1>Check a certificate</h1><p>See whether an IFRS Key CPD certificate is genuine.</p></div></div>
 <div class="wrap check">
 <form id="form"><label for="code" style="flex:1 1 100%">Certificate code</label>
-<input id="code" name="code" required maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="IK-XXXX-XXXX-XXXX">
+<input id="code" name="code" required maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="IK-XXXX-XXXX-XXXX">
 <button class="btn" type="submit">Check</button></form>
 <div id="result" role="status"></div>
 <noscript><p>Please turn on JavaScript to check a certificate.</p></noscript>
@@ -106,8 +106,16 @@
       "deletes their IFRS Key account.", "bad");
   }
 
+  // Accepts a code typed with spaces, other dashes or none, or without "IK".
+  function tidy(raw) {
+    var typed = raw.trim().toUpperCase();
+    var plain = typed.replace(/[\s\-\u2010-\u2015\u2212]/g, "");
+    var parts = /^(?:IK)?([2-9A-Z]{4})([2-9A-Z]{4})([2-9A-Z]{4})$/.exec(plain);
+    return parts ? "IK-" + parts.slice(1).join("-") : typed;
+  }
+
   function check(raw) {
-    var code = raw.trim().toUpperCase();
+    var code = tidy(raw);
     var run = ++latest;
     input.value = code;
     if (!pattern.test(code)) { notFound(); return; }
