@@ -18,6 +18,9 @@
   apply(saved());
   document.addEventListener("DOMContentLoaded", function () {
     apply(root.getAttribute("data-theme"));
+    // On narrow screens the contents list sits above the text, so start it closed.
+    var toc = document.querySelector(".toc details");
+    if (toc && matchMedia("(max-width:939px)").matches) toc.removeAttribute("open");
     var button = document.querySelector(".theme");
     if (!button) return;
     button.addEventListener("click", function () {
