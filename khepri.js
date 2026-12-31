@@ -9,7 +9,8 @@
   if (!box) return;
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  var dark = matchMedia("(prefers-color-scheme: dark)");
+  var root = document.documentElement;
+  var isDark = function () { return root.getAttribute("data-theme") === "dark"; };
   var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
   var cubicOut = function (t) { return 1 - Math.pow(1 - t, 3); };
   var backOut = function (t) {
@@ -36,7 +37,7 @@
     c.setTransform(ratio, 0, 0, ratio, pad * ratio, pad * ratio);
     c.clearRect(-pad, -pad, w + 2 * pad, h + 2 * pad);
 
-    var d = dark.matches, x = w * 0.5, y = h * 0.19, r = h * 0.135;
+    var d = isDark(), x = w * 0.5, y = h * 0.19, r = h * 0.135;
     var bright = d ? "255,234,158" : "240,190,69", rich = d ? "229,184,75" : "212,154,36";
     var aura = r * (2.2 + 0.9 * power);
     var alpha = (d ? 0.24 : 0.18) * glow + (d ? 0.28 : 0.24) * power;
@@ -112,6 +113,9 @@
     box.appendChild(canvas);
     layers.forEach(function (img) { box.appendChild(img); });
     box.parentNode.addEventListener("click", play);
+    // At rest, redraw the glow in the new theme's colours.
+    new MutationObserver(function () { if (entered && !running) draw(1, 0); })
+      .observe(root, {attributes: true, attributeFilter: ["data-theme"]});
     // Start when the emblem can be seen, so the first flight isn't missed.
     if (!("IntersectionObserver" in window)) { play(); return; }
     draw(0, 0);
