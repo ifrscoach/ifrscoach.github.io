@@ -157,3 +157,11 @@ article section+section{margin-top:44px;padding-top:44px;border-top:1px solid va
 [data-theme=dark] .studio{background:linear-gradient(#191c28,#141620)}
 [data-theme=dark] .face span{background:#1e2232}
 @media(prefers-reduced-motion:no-preference){.maker{animation:rise .46s ease-out .52s both}}
+.plans{max-width:860px;padding-block:72px}
+.plans table{width:100%;margin-top:24px;border-collapse:collapse;font-size:15px;line-height:1.45}
+.plans th,.plans td{padding:14px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.plans th{color:var(--ink);font-weight:600}
+.plans tbody th{width:40%;padding-left:0}
+.plans thead th{font-size:17px}
+.plans small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
+@media(max-width:560px){.plans table{font-size:14px}.plans th,.plans td{padding:12px 8px}.plans tbody th{width:36%}}
