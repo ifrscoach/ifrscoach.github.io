@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ifrscoach.github.io/sitemap.xml
