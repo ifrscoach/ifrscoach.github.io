@@ -165,3 +165,19 @@ article section+section{margin-top:44px;padding-top:44px;border-top:1px solid va
 .plans thead th{font-size:17px}
 .plans small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
 @media(max-width:560px){.plans table{font-size:14px}.plans th,.plans td{padding:12px 8px}.plans tbody th{width:36%}}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 12px 18px;
+  background: #1e3f9c;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 10px 0;
+}
+.skip:focus {
+  left: 0;
+}
